@@ -1,5 +1,5 @@
-# Clinic Management System
 
+# Clinic Management System
 A production-oriented **Clinic Management System** for a private clinic: React + TypeScript
 front end, Express + TypeScript REST API, **PostgreSQL** (via Prisma) as the single datastore.
 The UI is **Dari (RTL)** by default and is built to add Pashto/English later.
@@ -164,3 +164,4 @@ permission-gated RTL SPA shell.
 prescriptions with allergy checks and partial dispensing, laboratory result versioning/approval,
 pharmacy/inventory (FEFO, negative-stock prevention), billing with dual AFN/USD cash drawers,
 payroll & doctor commissions, reports with PDF/Excel export, and the automated backup scheduler.
+

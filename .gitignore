@@ -1,47 +1,148 @@
+
+# ==========================================
 # Dependencies
+# ==========================================
 node_modules/
 .pnp
 .pnp.js
+.pnp.*
+jspm_packages/
+web_modules/
+bower_components/
 
+# ==========================================
 # Build output
+# ==========================================
 dist/
 build/
+build/Release/
+.next/
+out/
+.nuxt/
+.output/
+.nitro/
+.svelte-kit/
+.vuepress/dist/
+.cache/
+.parcel-cache/
+.vuepress/
+.temp/
+**/.vitepress/dist/
+**/.vitepress/cache/
+.docusaurus/
+.serverless/
+.fusebox/
+.dynamodb/
+.firebase/
+.astro/
+.turbo/
+.nx/cache/
+.nx/workspace-data/
+.nx/migrate-runs/
+coverage/
+.nyc_output/
+.vitest/
 *.tsbuildinfo
 
-# Environment
+# ==========================================
+# Environment variables
+# ==========================================
 .env
 .env.*
 !.env.example
 
-# Prisma
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ==========================================
+# Runtime data
+# ==========================================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# Prisma / Database
+# ==========================================
 server/prisma/*.db
+server/prisma/*.db-journal
 server/prisma/migrations/dev.db*
 
-# Uploads / storage
+# ==========================================
+# Uploads / Storage
+# ==========================================
 storage/
 uploads/
 !storage/.gitkeep
 !uploads/.gitkeep
 
+# ==========================================
 # Backups
+# ==========================================
 backups/
 *.dump
 *.sql.gz
 
-# Logs
-logs/
-*.log
-npm-debug.log*
-pnpm-debug.log*
-yarn-error.log*
+# ==========================================
+# Test and coverage
+# ==========================================
+*.lcov
 
-# Editor / OS
+# ==========================================
+# Package manager caches
+# ==========================================
+.npm/
+.pnpm-store/
+.yarn-integrity
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# ==========================================
+# Tool caches
+# ==========================================
+lib-cov/
+.grunt/
+.nyc_output/
+.eslintcache
+.stylelintcache
+.node_repl_history
+.lock-wscript
+.cache/
+.tern-port
+.vscode-test/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
+
+# ==========================================
+# Editor / IDE
+# ==========================================
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# ==========================================
+# Operating system
+# ==========================================
 .DS_Store
 Thumbs.db
+Desktop.ini
 
-# Test / coverage
-coverage/
-.vitest/
+# ==========================================
+# Miscellaneous
+# ==========================================
+*.tgz
